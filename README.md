@@ -1,12 +1,18 @@
 # One Day in the News — Saturday 5 December 2026
 
+
 [![make.fun](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205)
+[![Rank](https://make.fun/badge/news-image-20261205/hong1231239/makefun-news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205)
+[![Reward](https://make.fun/badge/news-image-20261205/hong1231239/makefun-news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205)
+
 
 A newspaper front page summing up the world news of Saturday 5 December 2026,
 drawn programmatically and shipped as a single image. `main.ts` copies
 `entry.png` to `/output/entry.png`.
 
+
 **Stories on the page** (all reported on 5 December 2026):
+
 
 1. **The Gulf (lead)** — A US F-16 crashed into the sea near the Strait of
    Hormuz; the pilot ejected and was picked up by a US Navy drone boat off
@@ -30,22 +36,29 @@ drawn programmatically and shipped as a single image. `main.ts` copies
    Christine Lagarde tapped to chair the World Economic Forum; Gulf leaders
    at the Doha Forum urged an exit strategy for the US–Iran war.
 
+
 Built with the make.fun news-image kit. Entry image: 1024×1024 PNG,
 472,414 bytes. The drawing script (`draw_v2.py`, kept beside the repo)
 renders it deterministically with Pillow from the DejaVu fonts, at 2×
 supersampling downscaled with LANCZOS for crisp edges.
 
+
 ## Run it
+
 
 ```sh
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
+
 Two runs write byte-identical files.
 
+
 ## Verification
+
 
 The entry was checked by running it twice into separate output folders and
 comparing the two outputs byte for byte; they matched. The picture is a
 single square PNG, well inside the size cap, and the page was eyeballed for
 overflowing or overlapping text before submitting.
+
